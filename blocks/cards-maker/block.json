@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "rscards-maker/card-creator",
+    "version": "1.2.1",
+    "title": "RsCards Greeting Card Maker",
+    "category": "widgets",
+    "icon": "email-alt",
+    "description": "Insert the interactive holiday greeting card creator and customizer.",
+    "keywords": [ "greeting card", "christmas card", "ecards", "holiday", "wishes" ],
+    "supports": {
+        "html": false,
+        "align": [ "wide", "full" ]
+    },
+    "textdomain": "rscards-maker",
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./editor.css",
+    "render": "file:./render.php"
+}

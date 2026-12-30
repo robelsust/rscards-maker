@@ -1,0 +1,383 @@
+# Translation of RsCards Maker in Spanish (Spain)
+# Copyright (C) 2026 therssoftware
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: RsCards Maker 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rscards-maker\n"
+"Last-Translator: therssoftware <support@therssoftware.com>\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-09-09T15:40:00+00:00\n"
+"X-Generator: WP-CLI 2.9.0\n"
+"X-Domain: rscards-maker\n"
+
+msgid "Action"
+msgstr "Acción"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "All Cards"
+msgstr "Todas las tarjetas"
+
+msgid "Allow visitors to download their customized card directly as an image"
+msgstr "Permitir a los visitantes descargar su tarjeta personalizada directamente como imagen"
+
+msgid "Are you sure you want to delete this submission entry?"
+msgstr "¿Está seguro de que desea eliminar este envío?"
+
+msgid "Back to All Cards"
+msgstr "Volver a todas las tarjetas"
+
+msgid "Back to Cards"
+msgstr "Volver a las tarjetas"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Card"
+msgstr "Tarjeta"
+
+msgid "Card #%d"
+msgstr "Tarjeta #%d"
+
+msgid "Card Details & Typography"
+msgstr "Detalles de la tarjeta y tipografía"
+
+msgid "Card Display Name"
+msgstr "Nombre visible de la tarjeta"
+
+msgid "Card customizations saved successfully!"
+msgstr "¡Personalizaciones de la tarjeta guardadas con éxito!"
+
+msgid "Celebrate the joyful sounds and holiday spirit with love and cheer!"
+msgstr "¡Celebre los alegres sonidos y el espíritu festivo con amor y alegría!"
+
+msgid "Celebration"
+msgstr "Celebración"
+
+msgid "Celebration & Confetti"
+msgstr "Celebración y Confeti"
+
+msgid "Cheers to a fabulous New Year filled with health, happiness, and success!"
+msgstr "¡Brindemos por un Año Nuevo fabuloso lleno de salud, felicidad y éxito!"
+
+msgid "Choose a Greeting Card Design"
+msgstr "Elija un diseño de tarjeta de felicitación"
+
+msgid "Christmas"
+msgstr "Navidad"
+
+msgid "Configure card email delivery and visitor download preferences."
+msgstr "Configure el envío de tarjetas por correo y las preferencias de descarga de los visitantes."
+
+msgid "Cozy Holiday Wishes"
+msgstr "Deseos acogedores de fiestas"
+
+msgid "Create, customize, and share personalized holiday e-cards and greetings with your visitors."
+msgstr "Cree, personalice y comparta tarjetas electrónicas y felicitaciones festivas con sus visitantes."
+
+msgid "Customize Card"
+msgstr "Personalizar tarjeta"
+
+msgid "Customize: %s"
+msgstr "Personalizar: %s"
+
+msgid "Date Sent"
+msgstr "Fecha de envío"
+
+msgid "Default Greeting Text"
+msgstr "Texto de felicitación predeterminado"
+
+msgid "Default Sender Brand Name"
+msgstr "Nombre de marca del remitente predeterminado"
+
+msgid "Defaults to your site title if left blank."
+msgstr "Usa el título del sitio si se deja en blanco."
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Download Card Image"
+msgstr "Descargar imagen de tarjeta"
+
+msgid "Downloading Card..."
+msgstr "Descargando tarjeta..."
+
+msgid "Edit Card"
+msgstr "Editar tarjeta"
+
+msgid "Email Subject Line"
+msgstr "Línea de asunto del correo"
+
+msgid "Enables an instant \"Download Card Image\" button beside \"Send via Email\"."
+msgstr "Habilita un botón instantáneo de \"Descargar imagen de tarjeta\" junto a \"Enviar por correo\"."
+
+msgid "Failed to send email. Please check your mail settings and try again."
+msgstr "Error al enviar el correo. Verifique la configuración de correo e intente de nuevo."
+
+msgid "Failed to send greeting card. Please try again."
+msgstr "Error al enviar la tarjeta de felicitación. Intente de nuevo."
+
+msgid "Festive Holiday Pine"
+msgstr "Pino festivo navideño"
+
+msgid "Font Size (px)"
+msgstr "Tamaño de fuente (px)"
+
+msgid "Fresh pine scents, cozy memories, and holiday happiness to you!"
+msgstr "¡Aromas a pino fresco, recuerdos acogedores y felicidad festiva para usted!"
+
+msgid "Greeting Font Style"
+msgstr "Estilo de fuente del saludo"
+
+msgid "Happy New Year 2027"
+msgstr "Feliz Año Nuevo 2027"
+
+msgid "Heartfelt Thank You"
+msgstr "Sincero agradecimiento"
+
+msgid "Ho Ho Ho! Spreading festive joy and holiday magic your way!"
+msgstr "¡Ho Ho Ho! ¡Llevando alegría festiva y magia navideña hacia ti!"
+
+msgid "Holiday Greeting Card"
+msgstr "Tarjeta de felicitación festiva"
+
+msgid "How to Display Greeting Cards on Your Website:"
+msgstr "Cómo mostrar las tarjetas de felicitación en su sitio web:"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Insert the shortcode"
+msgstr "Inserte el shortcode"
+
+msgid "Interactive Live Preview"
+msgstr "Vista previa en vivo interactiva"
+
+msgid "Internal name shown in card selector."
+msgstr "Nombre interno mostrado en el selector de tarjetas."
+
+msgid "Jolly Santa & Reindeer"
+msgstr "Santa Claus y renos alegres"
+
+msgid "Joy to the World"
+msgstr "Paz y alegría en el mundo"
+
+msgid "Let the celebration begin! Wishing you endless fun and happiness!"
+msgstr "¡Que empiece la celebración! ¡Deseándole diversión y felicidad sin fin!"
+
+msgid "Live preview: changes appear instantly above"
+msgstr "Vista previa en vivo: los cambios aparecen al instante arriba"
+
+msgid "May peace, joy, and falling snowflakes brighten your holiday season."
+msgstr "Que la paz, la alegría y los copos de nieve iluminen su temporada festiva."
+
+msgid "May your home be filled with warmth, laughter, and holiday cheer."
+msgstr "Que su hogar se llene de calidez, risas y alegría navideña."
+
+msgid "Merry Christmas Classic"
+msgstr "Feliz Navidad Clásico"
+
+msgid "Message Font Family"
+msgstr "Familia de fuente del mensaje"
+
+msgid "Message Text Color"
+msgstr "Color del texto del mensaje"
+
+msgid "New Year"
+msgstr "Año Nuevo"
+
+msgid "No cards sent yet"
+msgstr "Aún no se han enviado tarjetas"
+
+msgid "Nordic Winter Minimal"
+msgstr "Invierno nórdico minimalista"
+
+msgid "Peace on Earth and goodwill to all. Wishing you blessed holidays."
+msgstr "Paz en la Tierra y buena voluntad a todos. Felices fiestas."
+
+msgid "Personal Message"
+msgstr "Mensaje personal"
+
+msgid "Personalize & Preview Your Card"
+msgstr "Personalice y previsualice su tarjeta"
+
+msgid "Personalized Holiday Greeting Message"
+msgstr "Mensaje de felicitación festivo personalizado"
+
+msgid "Please enter valid email addresses."
+msgstr "Por favor ingrese correos electrónicos válidos."
+
+msgid "Please fill in all required fields."
+msgstr "Por favor complete todos los campos requeridos."
+
+msgid "Pre-filled message when visitors select this card."
+msgstr "Mensaje predefinido cuando los visitantes seleccionan esta tarjeta."
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "RS Cards Maker"
+msgstr "RS Cards Maker"
+
+msgid "Rate 5 Stars"
+msgstr "Calificar con 5 estrellas"
+
+msgid "Recipient Email"
+msgstr "Correo del destinatario"
+
+msgid "Recipient's Email"
+msgstr "Correo del destinatario"
+
+msgid "RsCards Maker"
+msgstr "RsCards Maker"
+
+msgid "RsCards Maker Gutenberg block"
+msgstr "Bloque de Gutenberg RsCards Maker"
+
+msgid "RsCards Maker Settings"
+msgstr "Ajustes de RsCards Maker"
+
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+msgid "Season's Greetings"
+msgstr "Felices Fiestas"
+
+msgid "Send Card via Email"
+msgstr "Enviar tarjeta por correo"
+
+msgid "Sender"
+msgstr "Remitente"
+
+msgid "Sending you warm Nordic holiday greetings and peace this winter."
+msgstr "Enviándole cálidos saludos nórdicos y paz este invierno."
+
+msgid "Sending your card..."
+msgstr "Enviando su tarjeta..."
+
+msgid "Sent with holiday cheer via"
+msgstr "Enviado con alegría festiva a través de"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Settings saved successfully!"
+msgstr "¡Ajustes guardados con éxito!"
+
+msgid "Star of Bethlehem"
+msgstr "Estrella de Belén"
+
+msgid "Submission deleted successfully."
+msgstr "Envío eliminado con éxito."
+
+msgid "Submissions Log"
+msgstr "Registro de envíos"
+
+msgid "Submissions Log — Sent Greeting Cards"
+msgstr "Registro de envíos — Tarjetas de felicitación enviadas"
+
+msgid "Support"
+msgstr "Soporte"
+
+msgid "Text Color"
+msgstr "Color del texto"
+
+msgid "Thank You"
+msgstr "Gracias"
+
+msgid "The subject line recipients see in their inbox."
+msgstr "La línea de asunto que ven los destinatarios en su bandeja de entrada."
+
+msgid "There was an issue sending your card. Please check your information and try again."
+msgstr "Hubo un problema al enviar su tarjeta. Verifique su información e intente de nuevo."
+
+msgid "Total Cards Sent: %d"
+msgstr "Total de tarjetas enviadas: %d"
+
+msgid "Updates in real-time as you tweak colors, fonts, and text."
+msgstr "Se actualiza en tiempo real al cambiar colores, fuentes y texto."
+
+msgid "View Sent Cards Log →"
+msgstr "Ver registro de tarjetas enviadas →"
+
+msgid "Visitor Download Feature"
+msgstr "Función de descarga para visitantes"
+
+msgid "Warmest thoughts and best wishes for a wonderful holiday season!"
+msgstr "¡Los más cálidos pensamientos y mejores deseos para unas maravillosas fiestas!"
+
+msgid "When visitors send greeting cards via [rs-cards-maker] or the Gutenberg block, their delivery history will appear here."
+msgstr "Cuando los visitantes envían tarjetas a través de [rs-cards-maker] o el bloque de Gutenberg, su historial aparecerá aquí."
+
+msgid "Winter"
+msgstr "Invierno"
+
+msgid "Winter & Holidays"
+msgstr "Invierno y Fiestas"
+
+msgid "Winter Wonderland"
+msgstr "Paraíso Invernal"
+
+msgid "Wishing you a joyful Merry Christmas and a wonderful New Year!"
+msgstr "¡Deseándole una alegre y Feliz Navidad y un maravilloso Año Nuevo!"
+
+msgid "With heartfelt gratitude and deepest thanks for your kindness!"
+msgstr "¡Con sincera gratitud y el más profundo agradecimiento por su amabilidad!"
+
+msgid "Write your personal holiday wishes here..."
+msgstr "Escriba sus deseos festivos personales aquí..."
+
+msgid "You Received a Greeting Card!"
+msgstr "¡Has recibido una tarjeta de felicitación!"
+
+msgid "You have received a festive greeting card!"
+msgstr "¡Has recibido una tarjeta de felicitación festiva!"
+
+msgid "Your Email"
+msgstr "Su correo electrónico"
+
+msgid "Your Name"
+msgstr "Su nombre"
+
+msgid "Your greeting card was sent successfully! Happy Holidays!"
+msgstr "¡Su tarjeta de felicitación fue enviada con éxito! ¡Felices Fiestas!"
+
+msgid "e.g. Sarah Connor"
+msgstr "p. ej. Sarah Connor"
+
+msgid "friend@example.com"
+msgstr "amigo@example.com"
+
+msgid "has sent you a personalized holiday greeting."
+msgstr "te ha enviado una felicitación festiva personalizada."
+
+msgid "in the block editor."
+msgstr "en el editor de bloques."
+
+msgid "into any post, page, or widget. You can also use the native"
+msgstr "en cualquier entrada, página o widget. También puede utilizar el"
+
+msgid "you@example.com"
+msgstr "tu@example.com"
+
+msgid "★ Rate 5 Stars"
+msgstr "★ Calificar 5 estrellas"
+
+msgid "🎅 %s sent you a festive greeting card!"
+msgstr "🎅 ¡%s te ha enviado una tarjeta de felicitación festiva!"
+
+msgid "🎉 Your greeting card was sent successfully!"
+msgstr "🎉 ¡Su tarjeta de felicitación fue enviada con éxito!"
+
+msgid "🎉 Your greeting card was sent successfully! Holiday cheer is on its way."
+msgstr "🎉 ¡Su tarjeta de felicitación fue enviada con éxito! La alegría festiva está en camino."
+

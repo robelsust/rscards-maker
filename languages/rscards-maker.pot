@@ -1,0 +1,382 @@
+# Copyright (C) 2026 therssoftware
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: RsCards Maker 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rscards-maker\n"
+"Last-Translator: therssoftware <support@therssoftware.com>\n"
+"Language-Team: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-09T15:40:00+00:00\n"
+"PO-Revision-Date: 2026-09-09T15:40:00+00:00\n"
+"X-Generator: WP-CLI 2.9.0\n"
+"X-Domain: rscards-maker\n"
+
+msgid "Action"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "All Cards"
+msgstr ""
+
+msgid "Allow visitors to download their customized card directly as an image"
+msgstr ""
+
+msgid "Are you sure you want to delete this submission entry?"
+msgstr ""
+
+msgid "Back to All Cards"
+msgstr ""
+
+msgid "Back to Cards"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Card"
+msgstr ""
+
+msgid "Card #%d"
+msgstr ""
+
+msgid "Card Details & Typography"
+msgstr ""
+
+msgid "Card Display Name"
+msgstr ""
+
+msgid "Card customizations saved successfully!"
+msgstr ""
+
+msgid "Celebrate the joyful sounds and holiday spirit with love and cheer!"
+msgstr ""
+
+msgid "Celebration"
+msgstr ""
+
+msgid "Celebration & Confetti"
+msgstr ""
+
+msgid "Cheers to a fabulous New Year filled with health, happiness, and success!"
+msgstr ""
+
+msgid "Choose a Greeting Card Design"
+msgstr ""
+
+msgid "Christmas"
+msgstr ""
+
+msgid "Configure card email delivery and visitor download preferences."
+msgstr ""
+
+msgid "Cozy Holiday Wishes"
+msgstr ""
+
+msgid "Create, customize, and share personalized holiday e-cards and greetings with your visitors."
+msgstr ""
+
+msgid "Customize Card"
+msgstr ""
+
+msgid "Customize: %s"
+msgstr ""
+
+msgid "Date Sent"
+msgstr ""
+
+msgid "Default Greeting Text"
+msgstr ""
+
+msgid "Default Sender Brand Name"
+msgstr ""
+
+msgid "Defaults to your site title if left blank."
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Download Card Image"
+msgstr ""
+
+msgid "Downloading Card..."
+msgstr ""
+
+msgid "Edit Card"
+msgstr ""
+
+msgid "Email Subject Line"
+msgstr ""
+
+msgid "Enables an instant \"Download Card Image\" button beside \"Send via Email\"."
+msgstr ""
+
+msgid "Failed to send email. Please check your mail settings and try again."
+msgstr ""
+
+msgid "Failed to send greeting card. Please try again."
+msgstr ""
+
+msgid "Festive Holiday Pine"
+msgstr ""
+
+msgid "Font Size (px)"
+msgstr ""
+
+msgid "Fresh pine scents, cozy memories, and holiday happiness to you!"
+msgstr ""
+
+msgid "Greeting Font Style"
+msgstr ""
+
+msgid "Happy New Year 2027"
+msgstr ""
+
+msgid "Heartfelt Thank You"
+msgstr ""
+
+msgid "Ho Ho Ho! Spreading festive joy and holiday magic your way!"
+msgstr ""
+
+msgid "Holiday Greeting Card"
+msgstr ""
+
+msgid "How to Display Greeting Cards on Your Website:"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "Insert the shortcode"
+msgstr ""
+
+msgid "Interactive Live Preview"
+msgstr ""
+
+msgid "Internal name shown in card selector."
+msgstr ""
+
+msgid "Jolly Santa & Reindeer"
+msgstr ""
+
+msgid "Joy to the World"
+msgstr ""
+
+msgid "Let the celebration begin! Wishing you endless fun and happiness!"
+msgstr ""
+
+msgid "Live preview: changes appear instantly above"
+msgstr ""
+
+msgid "May peace, joy, and falling snowflakes brighten your holiday season."
+msgstr ""
+
+msgid "May your home be filled with warmth, laughter, and holiday cheer."
+msgstr ""
+
+msgid "Merry Christmas Classic"
+msgstr ""
+
+msgid "Message Font Family"
+msgstr ""
+
+msgid "Message Text Color"
+msgstr ""
+
+msgid "New Year"
+msgstr ""
+
+msgid "No cards sent yet"
+msgstr ""
+
+msgid "Nordic Winter Minimal"
+msgstr ""
+
+msgid "Peace on Earth and goodwill to all. Wishing you blessed holidays."
+msgstr ""
+
+msgid "Personal Message"
+msgstr ""
+
+msgid "Personalize & Preview Your Card"
+msgstr ""
+
+msgid "Personalized Holiday Greeting Message"
+msgstr ""
+
+msgid "Please enter valid email addresses."
+msgstr ""
+
+msgid "Please fill in all required fields."
+msgstr ""
+
+msgid "Pre-filled message when visitors select this card."
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "RS Cards Maker"
+msgstr ""
+
+msgid "Rate 5 Stars"
+msgstr ""
+
+msgid "Recipient Email"
+msgstr ""
+
+msgid "Recipient's Email"
+msgstr ""
+
+msgid "RsCards Maker"
+msgstr ""
+
+msgid "RsCards Maker Gutenberg block"
+msgstr ""
+
+msgid "RsCards Maker Settings"
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Season's Greetings"
+msgstr ""
+
+msgid "Send Card via Email"
+msgstr ""
+
+msgid "Sender"
+msgstr ""
+
+msgid "Sending you warm Nordic holiday greetings and peace this winter."
+msgstr ""
+
+msgid "Sending your card..."
+msgstr ""
+
+msgid "Sent with holiday cheer via"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings saved successfully!"
+msgstr ""
+
+msgid "Star of Bethlehem"
+msgstr ""
+
+msgid "Submission deleted successfully."
+msgstr ""
+
+msgid "Submissions Log"
+msgstr ""
+
+msgid "Submissions Log — Sent Greeting Cards"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Text Color"
+msgstr ""
+
+msgid "Thank You"
+msgstr ""
+
+msgid "The subject line recipients see in their inbox."
+msgstr ""
+
+msgid "There was an issue sending your card. Please check your information and try again."
+msgstr ""
+
+msgid "Total Cards Sent: %d"
+msgstr ""
+
+msgid "Updates in real-time as you tweak colors, fonts, and text."
+msgstr ""
+
+msgid "View Sent Cards Log →"
+msgstr ""
+
+msgid "Visitor Download Feature"
+msgstr ""
+
+msgid "Warmest thoughts and best wishes for a wonderful holiday season!"
+msgstr ""
+
+msgid "When visitors send greeting cards via [rs-cards-maker] or the Gutenberg block, their delivery history will appear here."
+msgstr ""
+
+msgid "Winter"
+msgstr ""
+
+msgid "Winter & Holidays"
+msgstr ""
+
+msgid "Winter Wonderland"
+msgstr ""
+
+msgid "Wishing you a joyful Merry Christmas and a wonderful New Year!"
+msgstr ""
+
+msgid "With heartfelt gratitude and deepest thanks for your kindness!"
+msgstr ""
+
+msgid "Write your personal holiday wishes here..."
+msgstr ""
+
+msgid "You Received a Greeting Card!"
+msgstr ""
+
+msgid "You have received a festive greeting card!"
+msgstr ""
+
+msgid "Your Email"
+msgstr ""
+
+msgid "Your Name"
+msgstr ""
+
+msgid "Your greeting card was sent successfully! Happy Holidays!"
+msgstr ""
+
+msgid "e.g. Sarah Connor"
+msgstr ""
+
+msgid "friend@example.com"
+msgstr ""
+
+msgid "has sent you a personalized holiday greeting."
+msgstr ""
+
+msgid "in the block editor."
+msgstr ""
+
+msgid "into any post, page, or widget. You can also use the native"
+msgstr ""
+
+msgid "you@example.com"
+msgstr ""
+
+msgid "★ Rate 5 Stars"
+msgstr ""
+
+msgid "🎅 %s sent you a festive greeting card!"
+msgstr ""
+
+msgid "🎉 Your greeting card was sent successfully!"
+msgstr ""
+
+msgid "🎉 Your greeting card was sent successfully! Holiday cheer is on its way."
+msgstr ""
+
